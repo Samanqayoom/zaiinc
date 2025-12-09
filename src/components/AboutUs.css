@@ -1,0 +1,185 @@
+/* About / Mission / Vision Section */
+.about-section {
+  position: relative; /* for image positioning */
+  background-color: #0f1c2c; /* dark blue */
+  padding: 60px 20px 200px; /* extra bottom padding for image to show in white part */
+  overflow: visible;
+}
+
+.about-container {
+  display: flex;
+  width: 100%;
+  max-width: 1200px;
+}
+
+.about-text {
+  flex: 1; /* left side text */
+  color: white !important;
+  font-size: 16px;
+  z-index: 2;
+  text-align: left; /* ensures heading & text left-aligned */
+  padding-right: 20px; /* spacing from right-side image */
+}
+
+.about-text h1, .about-text h2, .about-text p {
+  color: white;
+  margin-bottom: 15px;
+  text-align: left; /* extra safety */
+  margin-left: 70px;
+  
+}
+.abou-text h1{
+  font-size: 2.5rem;
+  font-weight: 700px;
+}
+.about-text h2{
+  font-size: 1.5rem;
+  font-weight: 600px;
+
+}
+.abou-text h3{
+  font-size: 1.25rem;
+  font-weight: 600px;
+
+}
+
+
+
+
+/* Right Image inside same section */
+.about-image {
+  position: absolute;
+  right: 200px;
+  bottom: -80px; /* image bottom aligns with section bottom */
+  width: 45%; /* small size */
+  max-width: 400px;
+}
+
+.about-image img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Leadership / Other Sections */
+.other-section {
+  background-color: #ffffff;
+  padding: 80px 20px 60px;
+  margin-top: 80px;
+}
+
+.team-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+.team-card {
+  flex: 1 1 300px;
+  background: #f3f4f6;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+/* Section Background */
+.leadership-section {
+  background-color: white;
+  padding: 50px 20px;
+  color: #0f1c2c;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Section Heading */
+.leadership-main-heading {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 50px;
+  color: #0f1c2c;
+  margin-top: 100px;
+}
+
+/* Cards Container */
+.leadership-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+/* Individual Card */
+.leader-card {
+  background-color: #0f1c2c;
+  border: 1px solid #ffffff33;
+  border-radius: 15px;
+  padding: 30px 25px;
+  max-width: 500px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.leader-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.7);
+}
+
+/* Name & Title */
+.leader-name {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #00bfff; /* Cyan highlight */
+  margin-bottom: 5px;
+}
+
+.leader-title {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #ffffff;
+  margin-bottom: 15px;
+}
+
+/* Description */
+.leader-description {
+  font-size: 1rem;
+  color: #e1e1e1;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+/* Quote */
+.leader-quote {
+  font-size: 1rem;
+  font-style: italic;
+  color: #00bfff; /* Cyan highlight */
+  margin-top: 15px;
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .leadership-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .leader-card {
+    max-width: 100%;
+  }
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .about-container {
+    flex-direction: column;
+  }
+
+  .about-image {
+    position: relative;
+    width: 80%;
+    max-width: none;
+    margin: 20px auto 0 auto; /* center on mobile */
+  }
+}

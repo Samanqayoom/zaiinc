@@ -1,0 +1,90 @@
+.bpa-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 50px 20px;
+  font-family: 'Poppins', sans-serif;
+  background: transparent;
+  color: #cbd5e1;       /* Soft text */
+  
+}
+
+.bpa-main-heading {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #cbd5e1;       /* Soft text */
+  
+  margin-bottom: 50px;
+}
+
+/* Cards container */
+.bpa-cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+/* Individual card */
+.bpa-card {
+  background: #0f1c2c;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  padding: 30px 25px;
+  flex: 1 1 350px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-align: center;
+}
+
+.bpa-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+.bpa-icon {
+  font-size: 2.5rem;
+  color: white;
+  margin-bottom: 15px;
+}
+
+.bpa-card h2 {
+  color: white;
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+
+.bpa-card p {
+  font-size: 1rem;
+  color: white;
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.bpa-card ul {
+  list-style-type: disc;
+  padding-left: 20px;
+  text-align: left;
+}
+
+.bpa-card ul li {
+  margin-bottom: 10px;
+  font-size: 0.98rem;
+  color:white;
+}
+
+/* Footer text */
+.bpa-footer-text {
+  text-align: center;
+  font-size: 1.2rem;
+  margin-top: 50px;
+  color: #0f1c2c;
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .bpa-cards-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}

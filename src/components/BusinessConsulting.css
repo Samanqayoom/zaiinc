@@ -1,0 +1,88 @@
+
+
+
+/* ===== Page Container ===== */
+.business-consulting-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 50px 20px;
+  background: transparent;     
+  color: #cbd5f5;
+}
+
+/* ===== Main Heading ===== */
+.bc-main-heading {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #f1f5f9;            
+  margin-bottom: 50px;
+}
+
+/* ===== Cards Container ===== */
+.bc-cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+/* ===== Individual Card ===== */
+.bc-card {
+  background: #0f1c2c;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  padding: 25px 30px;
+  flex: 1 1 350px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.bc-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+/* ===== Card Headings ===== */
+.bc-card h2 {
+  color: #e2e8f0;            
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  text-align: center;          /* Center heading */
+}
+
+/* ===== Card Description Text ===== */
+.bc-card-desc {
+  font-size: 1rem;
+  color: #cbd5e1;            
+  margin-bottom: 15px;
+  line-height: 1.6;
+  text-align: center;          /* Center description */
+}
+
+/* ===== List Styling ===== */
+.bc-card ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+.bc-card ul li {
+  margin-bottom: 10px;
+  font-size: 0.98rem;
+  color: #e5e7eb;           
+}
+
+/* ===== Icons Centered ===== */
+.bc-icon {
+  font-size: 40px;
+  margin-bottom: 15px;
+  display: block;          
+  text-align: center;      
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 992px) {
+  .bc-cards-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}

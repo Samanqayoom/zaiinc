@@ -1,0 +1,76 @@
+.services-page {
+  max-width: 1200px;
+  margin: auto;
+  padding: 80px 20px;
+  font-family: 'Poppins', sans-serif;
+  background-color:transparent; /* Dark background */
+}
+
+.services-main-heading {
+  font-size: 36px;
+  font-weight: 700;
+  text-align: center;
+  color: #f1f5f9; /* Soft white */
+  margin-bottom: 30px;
+}
+
+.services-intro {
+  max-width: 900px;
+  margin: 0 auto 50px;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #e0e7ff; /* Light readable text */
+  text-align: center;
+  padding: 0 20px;
+}
+
+/* Grid Layout */
+.services-grid {
+  display: grid;
+  gap: 30px;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Card */
+.service-card {
+
+  background-color: #1e293b; /* Darker hover */
+  padding: 30px 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.service-card:hover {
+  background-color: #1e293b; /* Darker hover */
+}
+
+.service-title {
+  color: #f1f5f9; /* Soft white heading */
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+}
+
+.service-text {
+  color: #e0e7ff; /* Light readable text */
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* Icon */
+.service-icon i {
+  font-size: 40px;
+  display: block;
+  margin-bottom: 15px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .services-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    padding: 0 10px;
+  }
+}

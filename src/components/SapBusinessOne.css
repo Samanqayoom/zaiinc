@@ -1,0 +1,78 @@
+/* Page Background */
+.sap-page {
+  background-color:transparent;
+  padding: 50px 20px;
+  font-family: 'Poppins', sans-serif;
+  color: #0f1c2c;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+/* Main Heading */
+.sap-main-heading {
+  text-align: center;
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #f1f5f9; /* Soft white */
+  margin-bottom: 50px;
+}
+
+/* Card Styling */
+.sap-card {
+  background: rgba(15, 28, 44, 0.95);
+  border-radius: 15px;
+  padding: 30px 25px;
+  margin-bottom: 30px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-align: center;
+}
+
+.sap-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.7);
+}
+
+/* Icons */
+.sap-icon {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+/* Card Headings */
+.sap-card-heading {
+  font-size: 1.8rem;
+  color: #f1f5f9; /* Soft white */
+  margin-bottom: 20px;
+}
+
+/* Card Paragraphs */
+.sap-card-paragraph {
+  font-size: 1rem;
+  color: #cbd5e1; /* Soft light grey */
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+/* Highlights */
+.sap-card-highlight {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #22c55e; /* Accent color for quote / highlight */
+  margin-top: 15px;
+}
+
+/* Footer Text */
+.sap-footer-text {
+  text-align: center;
+  font-size: 1.2rem;
+  margin-top: 50px;
+  font-weight: 600;
+  color: #f1f5f9;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .sap-card {
+    padding: 25px 20px;
+  }
+}

@@ -1,0 +1,107 @@
+/* Page Background */
+.it-support-page {
+  background-color: transparent;
+  padding: 50px 20px;
+  font-family: 'Poppins', sans-serif;
+  color: white;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Main Heading */
+.it-support-main-heading {
+  text-align: center;
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #f1f5f9;
+  margin-bottom: 50px;
+}
+
+/* Cards Container */
+
+/* Cards Container using Grid */
+.it-support-cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+  gap: 30px;
+}
+
+
+/* Individual Card */
+.it-support-card {
+  background: rgba(15, 28, 44, 0.95);
+  border-radius: 15px;
+  padding: 30px 25px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-align: center;
+  box-sizing: border-box; /* ✅ Include padding in width */
+}
+
+.it-support-card:last-child {
+  grid-column: 1 / -1; /* ✅ Last card spans all columns */
+}
+/* Responsive */
+@media (max-width: 992px) {
+  .it-support-cards-container {
+    grid-template-columns: 1fr; /* ✅ 1 card per row on small screens */
+  }
+}
+
+
+/* Hover effect */
+.it-support-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.7);
+}
+
+/* Icon */
+.it-support-icon {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+/* Card Headings */
+.it-support-card-heading {
+  font-size: 1.8rem;
+  color: #f1f5f9;
+  margin-bottom: 20px;
+}
+
+/* Card Paragraphs */
+.it-support-card-paragraph {
+  font-size: 1rem;
+  color: #cbd5e1;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+/* Highlights / Bullet Points removed */
+.it-support-card-highlights {
+  list-style: none; /* ✅ Remove bullets */
+  padding-left: 0;
+  margin-top: 10px;
+}
+
+.it-support-card-highlights li {
+  color: #cbd5e1;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+/* Footer Text */
+.it-support-footer-text {
+  text-align: center;
+  font-size: 1.2rem;
+  margin-top: 50px;
+  font-weight: 600;
+  color: #f1f5f9;
+}
+
+/* Responsive: 1 card per row on small screens */
+@media (max-width: 992px) {
+  .it-support-card {
+    flex: 0 1 100%; /* ✅ Full width on small screens */
+    padding: 25px 20px;
+  }
+}

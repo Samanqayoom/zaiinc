@@ -1,0 +1,165 @@
+.federal-page {
+  font-family: 'Poppins', sans-serif;
+  padding: 40px 20px;
+  color: #333;
+  max-width: 1500px;
+  margin: auto;
+  background-color: #ffffff;
+}
+
+/* Hero */
+.hero-section {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  background: #f9fafb;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  margin-bottom: 60px;
+}
+
+.hero-content {
+  flex: 1 1 500px;
+}
+
+.hero-content h1 {
+  font-size: 2.5rem;
+  color: #0f1c2c;
+}
+
+.hero-content p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+.hero-image {
+  flex: 1 1 500px;
+  text-align: center;
+}
+
+.hero-image img {
+  max-width: 100%;
+  border-radius: 16px;
+}
+
+/* Info sections */
+.info-section {
+  background: #f9fafb;
+  margin-bottom: 40px;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+  text-align: center;
+}
+.expertise h2{
+  text-align: center;
+}
+
+/* Expertise */
+.expertise-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.expertise-card {
+  background: white;
+  padding: 30px 20px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.expertise-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+.expertise-icon {
+  font-size: 3rem;
+  color: #A00028;
+  margin-bottom: 15px;
+}
+/* ----- Real World Icon Colors ----- */
+
+.expertise-card:nth-child(1) .expertise-icon {
+  color: #dc2626;  /* Red → Cybersecurity (danger / threat) */
+}
+
+.expertise-card:nth-child(2) .expertise-icon {
+  color: #2563eb;  /* Blue → IT Infrastructure / Servers */
+}
+
+.expertise-card:nth-child(3) .expertise-icon {
+  color: #8b5cf6;  /* Purple → AI & Automation / Innovation */
+}
+
+.expertise-card:nth-child(4) .expertise-icon {
+  color: #16a34a;  /* Green → Hardware & Software / Growth */
+}
+
+
+.expertise-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+/* Agencies */
+.agencies-alt {
+  background: #0f1c2c;
+  padding: 60px 20px;
+  border-radius: 16px;
+  text-align: center;
+  margin: 50px 0;
+}
+
+.agencies-alt h2 {
+  color: white;
+}
+
+.agencies-alt p {
+  color: #cbd5f5;
+}
+
+.agencies-grid-alt {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.agency-card-alt {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 12px;
+  width: 170px;
+  transition: 0.3s ease;
+}
+
+.agency-card-alt:hover {
+  transform: translateY(-5px);
+}
+
+.agency-card-alt img {
+  max-width: 80px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.agency-card-alt p {
+  font-size: 0.85rem;
+  color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-section {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+}

@@ -1,0 +1,95 @@
+/* ===== Page Container ===== */
+.bpr-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 50px 20px;
+  font-family: 'Poppins', sans-serif;
+  background:transparent; /* Dark background for professional look */
+  color: #cbd5e1;       /* Soft text */
+}
+
+/* ===== Main Heading ===== */
+.bpr-main-heading {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 50px;
+  color: #f1f5f9;
+}
+
+/* ===== Cards container ===== */
+.bpr-cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+/* ===== Individual Card ===== */
+.bpr-card {
+  background: rgba(15, 28, 44, 0.95);
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  padding: 25px 30px;
+  flex: 1 1 350px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.bpr-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.35);
+}
+
+/* ===== Icon ===== */
+.bpr-icon {
+  font-size: 42px;
+  margin-bottom: 15px;
+  display: block;
+  text-align: center;
+}
+
+/* ===== Card Headings ===== */
+.bpr-card h2 {
+  color: #e2e8f0;
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+/* ===== Card Text ===== */
+.bpr-card p {
+  font-size: 1rem;
+  color: #cbd5e1;
+  margin-bottom: 15px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* ===== List Styling ===== */
+.bpr-card ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+.bpr-card ul li {
+  margin-bottom: 10px;
+  font-size: 0.98rem;
+  color: #e5e7eb;
+}
+
+/* ===== Footer Text ===== */
+.bpr-footer-text {
+  text-align: center;
+  font-size: 1.2rem;
+  margin-top: 50px;
+  color: #38bdf8;
+  font-weight: 600;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 992px) {
+  .bpr-cards-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
